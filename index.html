@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es-GT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#ffe1ed">
+    <title>KrisCakes · Repostería por encargo</title>
+    <meta name="description" content="Contanos qué celebrás y prepará una consulta de postres para tu ocasión.">
+    <link rel="stylesheet" href="css/portada.css">
+    <link rel="stylesheet" href="css/inicio.css">
+    <link rel="stylesheet" href="css/menu.css">
+  </head>
+  <body>
+    <header class="sitebar">
+      <a class="brand" href="index.html">KrisCakes</a>
+      <button class="trigger" aria-expanded="false" aria-controls="menu0"><i aria-hidden="true"></i>Menú</button>
+      <nav id="menu0" aria-label="Navegación principal">
+        <a aria-current="page" href="index.html">Inicio</a>
+        <a href="postres.html">Nuestra carta</a>
+        <a href="#ocasiones">Ocasiones</a>
+        <a href="#consulta">Cotizar</a>
+        <a class="basket" href="postres.html#pedido">Mi pedido</a>
+      </nav>
+    </header>
+    <main>
+      <section class="welcome">
+        <div class="copy">
+          <p class="kicker">Repostería por encargo</p>
+          <h1>La mesa está <em>servida.</em></h1>
+          <p>Desde un vasito de fresa hasta una mesa de postres para compartir. Elegí los sabores y contanos qué vas a celebrar.</p>
+          <a class="action" href="#consulta">Cotizar mi ocasión</a>
+          <a class="secondary" href="postres.html">Ver los postres</a>
+        </div>
+        <figure>
+          <img src="img/mesa.webp" alt="Mesa de KrisCakes con cupcakes rosados, brownie, vasito de fresa y cheesecake">
+        </figure>
+      </section>
+      <section id="ocasiones" class="lookbook">
+        <div class="lookhead">
+          <h2>Una mesa para <em>cada ocasión.</em></h2>
+          <div role="group" aria-label="Elegir una ocasión" class="pills">
+            <button aria-pressed="true" data-occasion="Cumpleaños">Cumpleaños</button>
+            <button aria-pressed="false" data-occasion="Reunión">Reunión</button>
+            <button aria-pressed="false" data-occasion="Regalo">Regalo</button>
+          </div>
+        </div>
+        <div class="spread">
+          <figure>
+            <img id="occasionPhoto" alt="">
+          </figure>
+          <div class="spreadCopy" aria-live="polite">
+            <h3 id="occasionHeading"></h3>
+            <p id="occasionText"></p>
+            <a id="occasionQuote" class="action" href="#consulta"></a>
+          </div>
+        </div>
+      </section>
+      <section id="consulta" class="inquiry">
+        <div class="guide">
+          <img src="img/cupcake-1.webp" loading="lazy" alt="Cupcake de vainilla con crema rosa y chispitas">
+          <div>
+            <h2>Hablemos de tu pedido</h2>
+            <p>Con la fecha y el número de personas, KrisCakes puede revisar opciones, precio y disponibilidad. Si ya elegiste tus postres, también podés <a href="postres.html">armar un pedido por unidades</a>.</p>
+          </div>
+        </div>
+        <form id="quote">
+          <label>Ocasión<select name="occasion">
+              <option>Cumpleaños</option>
+              <option>Reunión</option>
+              <option>Regalo</option>
+              <option>Otra ocasión</option>
+            </select></label>
+          <div class="fields">
+            <label>Fecha aproximada<input type="date" name="date"></label>
+            <label>¿Para cuántas personas?<input type="number" min="1" step="1" name="people" placeholder="Ej. 12"></label>
+          </div>
+          <label>¿Qué postres o decoraciones te interesan?<textarea name="idea" rows="3" placeholder="Me gustaría combinar brownies y vasitos de fresa."></textarea></label>
+          <button class="action">Preparar mi consulta</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <span class="brand">KrisCakes</span>
+      <span>Vista previa privada · Imágenes de referencia</span>
+    </footer>
+    <dialog id="draft" aria-labelledby="draft-title">
+      <h2 id="draft-title">Tu consulta para KrisCakes</h2>
+      <p>Revisá tu consulta. La entrega y la forma de pago se acuerdan con KrisCakes en el chat.</p>
+      <textarea id="message" rows="7" aria-label="Consulta editable"></textarea>
+      <a id="quoteWa" hidden class="action" target="_blank" rel="noopener noreferrer"></a>
+      <a id="quoteIg" hidden class="action" target="_blank" rel="noopener noreferrer"></a>
+      <button class="back" id="copy">Copiar consulta</button>
+      <button class="back" id="back">Volver</button>
+      <p role="status" id="result"></p>
+    </dialog>
+    <script src="contenido/ocasiones.js"></script>
+    <script src="js/ocasiones.js"></script>
+    <script src="config/contactos.js"></script>
+    <script src="js/canales.js"></script>
+    <script src="js/consulta.js"></script>
+    <script src="js/menu.js"></script>
+  </body>
+</html>

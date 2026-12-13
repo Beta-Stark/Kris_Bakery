@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es-GT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#ffdce9">
+    <title>KrisCakes · Catálogo de postres</title>
+    <meta name="description" content="Explorá y personalizá los postres de KrisCakes.">
+    <link rel="stylesheet" href="css/portada.css">
+    <link rel="stylesheet" href="css/menu.css">
+  </head>
+  <body>
+    <header class="sitebar">
+      <a class="brand" href="index.html">KrisCakes</a>
+      <button class="trigger" aria-expanded="false" aria-controls="menu1"><i aria-hidden="true"></i>Menú</button>
+      <nav id="menu1" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a aria-current="page" href="postres.html">Nuestra carta</a>
+        <a href="index.html#ocasiones">Ocasiones</a>
+        <a href="index.html#consulta">Cotizar</a>
+        <button id="bag" class="basket">Mi pedido (0)</button>
+      </nav>
+    </header>
+    <main>
+      <section class="collection" id="catalogo">
+        <h1>La carta <em>dulce.</em></h1>
+        <p class="cartaIntro">Fresa, chocolate o vainilla. Abrí un postre para elegir su decoración y armar tu pedido.</p>
+        <div class="grid" id="lista-postres"></div>
+      </section>
+    </main>
+    <footer>
+      <span class="brand">KrisCakes</span>
+      <a href="catalogo.pdf">Descargar catálogo PDF</a>
+      <span>Imágenes ilustrativas. Precio y disponibilidad por confirmar.</span>
+    </footer>
+    <dialog id="detail" aria-labelledby="name">
+      <button class="back" data-close>Volver al catálogo</button>
+      <div class="editor">
+        <img id="preview" alt="">
+        <div>
+          <h2 id="name"></h2>
+          <p id="desc"></p>
+          <fieldset>
+            <legend>Elegí la decoración</legend>
+            <div id="options"></div>
+          </fieldset>
+          <p id="combination" aria-live="polite"></p>
+          <label>Cantidad <input id="units" type="number" min="1" max="999" value="1" required></label>
+          <button id="add" class="action">Agregar a mi pedido</button>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="order" aria-labelledby="orderTitle">
+      <button class="back" data-close>Seguir viendo postres</button>
+      <h2 id="orderTitle">Mi pedido</h2>
+      <div id="lines"></div>
+      <p id="terms">KrisCakes confirmará precio y disponibilidad en el chat. Allí se acuerdan la entrega y la forma de pago.</p>
+      <label id="dateLabel">Fecha deseada <input id="date" type="date"></label>
+      <a id="whatsapp" hidden class="action" target="_blank" rel="noopener noreferrer"></a>
+      <button id="prepareIg" hidden class="action">Copiar pedido y abrir Instagram</button>
+      <a id="orderIg" hidden class="action" target="_blank" rel="noopener noreferrer"></a>
+      <button id="copy" class="back">Copiar para cotizar</button>
+      <textarea id="manual" hidden aria-label="Mensaje para copiar"></textarea>
+      <p role="status" id="feedback"></p>
+    </dialog>
+    <script src="config/contactos.js"></script>
+    <script src="js/canales.js"></script>
+    <script src="contenido/postres.js"></script>
+    <script src="js/carta.js"></script>
+    <script src="js/pedido.js"></script>
+    <script src="js/menu.js"></script>
+  </body>
+</html>

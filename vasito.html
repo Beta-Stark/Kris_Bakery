@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es-GT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>KrisCakes · Personalizá tu vasito</title>
+    <link rel="stylesheet" href="css/vasito.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <header class="sitebar">
+      <a class="brand" href="index.html">KrisCakes</a>
+      <button class="trigger" aria-expanded="false" aria-controls="menu2"><i aria-hidden="true"></i>Menú</button>
+      <nav id="menu2" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="postres.html">Nuestra carta</a>
+        <a href="index.html#ocasiones">Ocasiones</a>
+        <a href="index.html#consulta">Cotizar</a>
+        <a class="basket" href="postres.html#pedido">Mi pedido</a>
+      </nav>
+    </header>
+    <main>
+      <figure>
+        <img id="photo" src="img/vasito-3.webp" alt="Vasito con crema batida y media fresa">
+        <figcaption>
+          <span class="caption" id="caption" aria-live="polite">El completo</span>
+        </figcaption>
+      </figure>
+      <section>
+        <span class="eyebrow">Personalización</span>
+        <h1>Vasito de fresa</h1>
+        <p>Una base de galleta, crema y cobertura de fresa. El toque de arriba lo elegís vos.</p>
+        <fieldset>
+          <legend>Personalizá tu vasito</legend>
+          <label>Copito de crema batida<input id="cream" type="checkbox" checked></label>
+          <label>Media fresa fresca<input id="berry" type="checkbox" checked></label>
+        </fieldset>
+        <div class="qty">
+          <b>Cantidad</b>
+          <div class="counter">
+            <button id="minus" aria-label="Quitar un vasito" disabled>−</button>
+            <output id="count">1</output>
+            <button id="plus" aria-label="Agregar un vasito">+</button>
+          </div>
+        </div>
+        <button class="primary" id="order">Preparar mi pedido</button>
+      </section>
+    </main>
+    <footer>Imágenes ilustrativas · Precio y disponibilidad por confirmar.</footer>
+    <dialog id="summary">
+      <h2>Tu pedido</h2>
+      <p>Completá la fecha y copiá el mensaje para cotizar con KrisCakes.</p>
+      <textarea id="message" aria-label="Mensaje de pedido"></textarea>
+      <a id="wa" hidden target="_blank" rel="noopener noreferrer"></a>
+      <a id="ig" hidden target="_blank" rel="noopener noreferrer"></a>
+      <button id="copy">Copiar mensaje</button>
+      <button id="closeDialog">Volver</button>
+      <div role="status" id="status"></div>
+    </dialog>
+    <script src="config/contactos.js"></script>
+    <script src="js/canales.js"></script>
+    <script src="contenido/postres.js"></script>
+    <script src="js/vasito.js"></script>
+    <script src="js/menu.js"></script>
+  </head>
+</html>
